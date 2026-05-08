@@ -1,0 +1,13 @@
+# Sensitive files
+db.php
+AWS.rtf
+AWS.txt
+*.pem
+*.key
+
+# Deployment/Setup scripts (Security risk if left on server)
+setup.php
+seed.php
+
+# OS files
+.DS_Store
