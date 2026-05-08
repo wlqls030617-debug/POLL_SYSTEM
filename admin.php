@@ -135,7 +135,10 @@ while($row = $stmt->fetch()) {
                 <div class="logo">POLL<span>_</span> Admin <small>v2.0</small></div>
                 <h1>실시간 설문 통계</h1>
             </div>
-            <a href="?logout=1" style="background: #fff; padding: 0.5rem 1rem; border-radius: 10px; box-shadow: var(--shadow); color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">로그아웃</a>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <a href="download.php" style="background: var(--primary-color); padding: 0.5rem 1.2rem; border-radius: 10px; box-shadow: var(--shadow); color: white; text-decoration: none; font-size: 0.9rem; font-weight: 600;">CSV 다운로드</a>
+                <a href="?logout=1" style="background: #fff; padding: 0.5rem 1rem; border-radius: 10px; box-shadow: var(--shadow); color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">로그아웃</a>
+            </div>
         </header>
 
         <div class="summary-banner">
